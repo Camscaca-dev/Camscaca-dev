@@ -138,8 +138,12 @@ Explore my other repositories and follow my learning journey.
 
 <div align="center">
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Camscaca-dev&show_icons=true&theme=material-palenight)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Camscaca-dev&show_icons=true&theme=material-palenight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Camscaca-dev&layout=compact&theme=material-palenight&hide_border=true" />
+
 </div>
+
 
 ---
 
