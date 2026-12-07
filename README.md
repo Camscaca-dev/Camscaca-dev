@@ -22,8 +22,16 @@ I'm interested in software development, programming and technology. I enjoy expl
 
 - Currently studying Informatics at IFC.
 - Exploring different programming languages and technologies.
-- Interested in software development and computer science.
+- Interested in software development.
 - Always learning and building something new.
+
+Skills & Courses
+- SQL — Basic
+- Python — Basic
+- JavaScript — Intermediate
+- TypeScript — Intermediate
+- Web Design — Advanced (Certificate)
+- Excel Course — ENAP (Certificate)
 
 ---
 
